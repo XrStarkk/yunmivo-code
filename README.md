@@ -7,10 +7,10 @@
 **在一个窗口里和 AI 写代码、看改动，也可以让多个模型分工开发、交叉检查。**
 
 [![Windows 正式版](https://img.shields.io/github/v/release/XrStarkk/yunmivo-code?label=Windows&color=1f6f63&style=flat-square)](https://github.com/XrStarkk/yunmivo-code/releases/latest)
-[![Mac 内测版](https://img.shields.io/badge/Mac-Apple%20Silicon-55596a?style=flat-square)](https://github.com/XrStarkk/yunmivo-code/releases/tag/v1.3.6-mac.1)
+[![Mac 内测版](https://img.shields.io/badge/Mac-Apple%20Silicon-55596a?style=flat-square)](https://github.com/XrStarkk/yunmivo-code/releases/tag/v1.3.10-mac.1)
 [![QQ 交流群](https://img.shields.io/badge/QQ-708099041-1687c2?style=flat-square)](#交流与反馈)
 
-[**下载 Windows 正式版**](https://github.com/XrStarkk/yunmivo-code/releases/latest)　·　[**下载 Mac 内测版**](https://github.com/XrStarkk/yunmivo-code/releases/tag/v1.3.6-mac.1)　·　[云米官网](https://api.yunmivo.top)　·　[模型广场](https://api.yunmivo.top/model-plaza)　·　[接入文档](https://api.yunmivo.top/docs)
+[**下载 Windows 正式版**](https://github.com/XrStarkk/yunmivo-code/releases/latest)　·　[**下载 Mac 内测版**](https://github.com/XrStarkk/yunmivo-code/releases/tag/v1.3.10-mac.1)　·　[云米官网](https://api.yunmivo.top)　·　[模型广场](https://api.yunmivo.top/model-plaza)　·　[接入文档](https://api.yunmivo.top/docs)
 
 </div>
 
@@ -20,7 +20,7 @@
 
 [快速上手](#快速上手) · [蜂群怎么选](#三种蜂群工作形态) · [内核与模型](#选择内核和模型分组) · [主题与宠物](#主题与鼠标宠物) · [会话与更新](#会话与更新)
 
-> **最近更新 · Windows 1.3.7–1.3.10**<br />
+> **最近更新 · Windows 1.3.10 和 Mac 1.3.10 内测版**<br />
 > 新增 macOS 主题和自由取色，蜂群现在有三种工作形态。外观、引擎和 MCP 设置页做了精简，路径和连接信息点名称即可展开。还修复了工蜂已完成却仍显示运行中、连续修改编队互相覆盖，以及大量文件合并失败等问题。[查看各版更新说明](https://github.com/XrStarkk/yunmivo-code/releases)
 
 ## 快速上手
@@ -28,7 +28,7 @@
 | 使用环境 | 下载和安装 |
 | --- | --- |
 | **Windows 10 / 11 x64** | 打开 [最新正式版](https://github.com/XrStarkk/yunmivo-code/releases/latest)，在附件中选择 `YunMivoCode-Setup-版本号.exe`，运行安装向导。 |
-| **Mac · Apple 芯片** | macOS 14 及以上可试用 [v1.3.6 内测版 DMG](https://github.com/XrStarkk/yunmivo-code/releases/download/v1.3.6-mac.1/YunMivoCode-1.3.6-mac-arm64-preview.dmg)。将应用拖到「应用程序」，后续手动更新。首次打开请参阅 [Mac 安装说明](https://github.com/XrStarkk/yunmivo-code/releases/tag/v1.3.6-mac.1)。 |
+| **Mac · Apple 芯片** | macOS 14 及以上可用 [v1.3.10 Mac 内测版 DMG](https://github.com/XrStarkk/yunmivo-code/releases/download/v1.3.10-mac.1/YunMivoCode-1.3.10-mac.1-arm64.dmg)。请先按 ⌘Q 退出旧版，再把应用拖到「应用程序」并选择「替换」。[首次安装说明](https://github.com/XrStarkk/yunmivo-code/releases/tag/v1.3.10-mac.1) |
 
 以下界面和功能以 **Windows 正式版** 为准。Windows 上直接选「macOS」主题就能使用图中的外观。
 
@@ -163,7 +163,8 @@
 
 - **找回对话**　项目名和会话标题更大，选中的会话有主题色标记。点整行即可切换。暂时不用的对话可以归档，之后到「已归档会话」恢复。重新打开客户端会回到上次会话，可接着聊。
 - **边工作边更新**　Windows 版会在后台检查和下载更新。「偏好设置 → 关于」可以手动检查更新、查看下载进度和更新说明。任务还在运行时可选「等待任务结束后安装」，也可以取消预约。若有待批准的操作，请先处理。
-- **旧测试版升级**　如果 `1.3.8-rc.10` 提示检查更新失败，请退出客户端，下载 [Windows 正式版](https://github.com/XrStarkk/yunmivo-code/releases/latest) 安装到原目录一次。之后可正常接收正式版更新。
+- **Mac 内测版更新**　1.3.6 用户需先手动下载一次。从 1.3.10-mac.1 起，客户端会自动检查 Mac 新版并在后台下载、校验。看到「更新已就绪」后点「打开安装包」，等任务结束，按 ⌘Q 退出客户端，再把新版拖进「应用程序」替换。也可在「偏好设置 → 关于」检查进度。
+- **Windows 旧测试版升级**　如果 `1.3.8-rc.10` 提示检查更新失败，请退出客户端，下载 [Windows 正式版](https://github.com/XrStarkk/yunmivo-code/releases/latest) 安装到原目录一次。之后可正常接收正式版更新。
 - **查看线路和账户**　「监控」看渠道成功率与首字延迟，「模型广场」查模型和分组，「账户」看自己的余额和用量。还可以直接打开公告、充值和鹈鹕测智。
 
 ## 交流与反馈
