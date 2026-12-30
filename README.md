@@ -7,10 +7,10 @@
 **在一个窗口里和 AI 写代码、看改动，也可以让多个模型分工开发、交叉检查。**
 
 [![Windows 正式版](https://img.shields.io/github/v/release/XrStarkk/yunmivo-code?label=Windows&color=1f6f63&style=flat-square)](https://github.com/XrStarkk/yunmivo-code/releases/latest)
-[![Mac 内测版](https://img.shields.io/badge/Mac-Apple%20Silicon-55596a?style=flat-square)](https://github.com/XrStarkk/yunmivo-code/releases/tag/v1.3.10-mac.1)
+[![Mac 内测版](https://img.shields.io/badge/Mac-Apple%20Silicon-55596a?style=flat-square)](https://github.com/XrStarkk/yunmivo-code/releases/tag/v1.3.11-mac.1)
 [![QQ 交流群](https://img.shields.io/badge/QQ-708099041-1687c2?style=flat-square)](#交流与反馈)
 
-[**下载 Windows 正式版**](https://github.com/XrStarkk/yunmivo-code/releases/latest)　·　[**下载 Mac 内测版**](https://github.com/XrStarkk/yunmivo-code/releases/tag/v1.3.10-mac.1)　·　[云米官网](https://api.yunmivo.top)　·　[模型广场](https://api.yunmivo.top/model-plaza)　·　[接入文档](https://api.yunmivo.top/docs)
+[**下载 Windows 正式版**](https://github.com/XrStarkk/yunmivo-code/releases/latest)　·　[**下载 Mac 内测版**](https://github.com/XrStarkk/yunmivo-code/releases/tag/v1.3.11-mac.1)　·　[云米官网](https://api.yunmivo.top)　·　[模型广场](https://api.yunmivo.top/model-plaza)　·　[接入文档](https://api.yunmivo.top/docs)
 
 </div>
 
@@ -20,15 +20,15 @@
 
 [快速上手](#快速上手) · [蜂群怎么选](#三种蜂群工作形态) · [内核与模型](#选择内核和模型分组) · [主题与宠物](#主题与鼠标宠物) · [会话与更新](#会话与更新)
 
-> **最近更新 · Windows 1.3.10 和 Mac 1.3.10 内测版**<br />
-> 新增 macOS 主题和自由取色，蜂群现在有三种工作形态。外观、引擎和 MCP 设置页做了精简，路径和连接信息点名称即可展开。还修复了工蜂已完成却仍显示运行中、连续修改编队互相覆盖，以及大量文件合并失败等问题。[查看各版更新说明](https://github.com/XrStarkk/yunmivo-code/releases)
+> **最近更新 · Windows 1.3.11 和 Mac 1.3.11 内测版**<br />
+> 蜂群一键编队会参考可用模型和已安装的内核。选分组时能查看上下文上限和峰谷价，关闭窗口时可以记住选择。Windows 版还优化了宽屏下的托盘收放动画。[查看各版更新说明](https://github.com/XrStarkk/yunmivo-code/releases)
 
 ## 快速上手
 
 | 使用环境 | 下载和安装 |
 | --- | --- |
 | **Windows 10 / 11 x64** | 打开 [最新正式版](https://github.com/XrStarkk/yunmivo-code/releases/latest)，在附件中选择 `YunMivoCode-Setup-版本号.exe`，运行安装向导。 |
-| **Mac · Apple 芯片** | macOS 14 及以上可用 [v1.3.10 Mac 内测版 DMG](https://github.com/XrStarkk/yunmivo-code/releases/download/v1.3.10-mac.1/YunMivoCode-1.3.10-mac.1-arm64.dmg)。请先按 ⌘Q 退出旧版，再把应用拖到「应用程序」并选择「替换」。[首次安装说明](https://github.com/XrStarkk/yunmivo-code/releases/tag/v1.3.10-mac.1) |
+| **Mac · Apple 芯片** | macOS 14 及以上可用 [v1.3.11 Mac 内测版 DMG](https://github.com/XrStarkk/yunmivo-code/releases/download/v1.3.11-mac.1/YunMivoCode-1.3.11-mac.1-arm64.dmg)。请先按 ⌘Q 退出旧版，再把应用拖到「应用程序」并选择「替换」。[首次安装说明](https://github.com/XrStarkk/yunmivo-code/releases/tag/v1.3.11-mac.1) |
 
 以下界面和功能以 **Windows 正式版** 为准。Windows 上直接选「macOS」主题就能使用图中的外观。
 
